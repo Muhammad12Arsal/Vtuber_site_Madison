@@ -1233,19 +1233,40 @@ export default function Home() {
       </section>
 
       {/* Contact Section */}
-      <section
-        id="contact"
-        className="scroll-mt-24 py-20 px-6 text-center"
-        aria-label="Contact"
-      >
-        <h2 className="text-3xl font-bold mb-4">Contact</h2>
-        <p className="mb-6">
-          Ready to bring your VTuber character to life? Let’s work together!
-        </p>
-        <Button className="bg-purple-600 text-white hover:bg-purple-700">
-          Get in Touch
-        </Button>
-      </section>
+      {/* Contact Section */}
+<section
+  id="contact"
+  className="scroll-mt-24 py-20 px-6 text-center"
+  aria-label="Contact"
+>
+  <h2 className="text-3xl font-bold mb-4">Contact</h2>
+  <p className="mb-6">
+    Ready to bring your VTuber character to life? Let’s work together!
+  </p>
+
+  <div className="flex justify-center gap-4">
+    {/* Discord Button */}
+    <a
+      href="https://discord.gg/WEfrKYvYhn"  // <-- apna discord invite link yahan dalna
+      target="_blank"
+      rel="noopener noreferrer"
+      className="px-6 py-3 rounded-lg bg-indigo-600 text-white font-medium shadow hover:bg-indigo-700 transition"
+    >
+      Join Discord
+    </a>
+
+    {/* Twitter Button */}
+    <a
+      href="https://x.com/Neonola_laitcov"  // <-- apna twitter handle yahan dalna
+      target="_blank" 
+      rel="noopener noreferrer"
+      className="px-6 py-3 rounded-lg bg-sky-500 text-white font-medium shadow hover:bg-sky-600 transition"
+    >
+      Follow on Twitter
+    </a>
+  </div>
+</section>
+
     </main>
   );
 }
